@@ -1,0 +1,131 @@
+{
+	// JavaScript/TypeScript snippets
+	"eslint-disable-next-line": {
+		"prefix": "es",
+		"body": "// eslint-disable-next-line",
+		"description": "eslint-script-disable-next-line",
+		"scope": "javascript,typescript,jsx,tsx"
+	},
+	"object-entries": {
+		"prefix": "obj",
+		"body": "Object.entries($1).forEach(([key, value]) => {\n\tconsole.log('key:', key, 'value:', value)\n})",
+		"description": "object-entries-js",
+		"scope": "javascript,typescript,jsx,tsx"
+	},
+	"switch-statement": {
+		"prefix": "switch",
+		"body": "switch($1) {\n\tcase 'value1':\n\t\tbreak\n\tdefault:\n\t\tbreak\n}",
+		"description": "switch-js",
+		"scope": "javascript,typescript,jsx,tsx"
+	},
+	"console-log": {
+		"prefix": "log",
+		"body": "console.log('🦕 $1')",
+		"description": "console-log",
+		"scope": "javascript,typescript,jsx,tsx"
+	},
+	"promises-allsettled": {
+		"prefix": "promises",
+		"body": "const promises = [\n\t$1,\n]\nconst results = await Promise.allSettled(promises)",
+		"description": "promises",
+		"scope": "javascript,typescript,jsx,tsx"
+	},
+
+	// TypeScript specific
+	"vue35-define-props": {
+		"prefix": "vprops",
+		"body": "const { piece = 'gold' } = defineProps<{\n\tpiece?: Piece\n\tsmall?: boolean\n}>()",
+		"description": "vue3.5-define-props",
+		"scope": "typescript,tsx,vue"
+	},
+	"vue33-define-emits": {
+		"prefix": "vemits",
+		"body": "const emit = defineEmits<{\n\tchange: [id: number]\n\tupdate: [value: string]\n}>()",
+		"description": "vue3.3-define-emits",
+		"scope": "typescript,tsx,vue"
+	},
+
+	// Vue specific (legacy - for Options API)
+	"vue-computed": {
+		"prefix": "vcomputed",
+		"body": "$1: {\n\tget() { return this.$store.getters.$2 },\n\tset(val) { this.$store.dispatch(`$3/\\${$4}`, val) },\n},",
+		"description": "vue-computed",
+		"scope": "javascript,typescript,vue"
+	},
+	"vue-set": {
+		"prefix": "vset",
+		"body": "this.$set($1, $2, $3)",
+		"description": "vue-set",
+		"scope": "javascript,typescript,vue"
+	},
+	"vue-watch": {
+		"prefix": "vwatch",
+		"body": "$1: {\n\thandler() {\n\t},\n\tdeep: true,\n},",
+		"description": "vue-watch",
+		"scope": "javascript,typescript,vue"
+	},
+
+	// Vue template snippets
+	"vue-template-pug": {
+		"prefix": "vpug",
+		"body": "<template lang=\"pug\">\n$1\n</template>",
+		"description": "vue-template-pug",
+		"scope": "vue"
+	},
+	"vue-template-html": {
+		"prefix": "vhtml",
+		"body": "<template>\n$1\n</template>",
+		"description": "vue-template-html",
+		"scope": "vue"
+	},
+	"vue-style": {
+		"prefix": "vss",
+		"body": "<style scoped>\n.pallet {\n\tcolor: $1;\n}\n</style>",
+		"description": "vue-style",
+		"scope": "vue"
+	},
+	"vue-style-sass": {
+		"prefix": "vsass",
+		"body": "<style scoped lang=\"sass\">\n$1\n</style>",
+		"description": "vue-style-sass",
+		"scope": "vue"
+	},
+	"vue-script-ts-define-component": {
+		"prefix": "vts-defineComponent",
+		"body": "<script lang=\"ts\">\nimport { defineComponent } from 'vue'\n\nexport default defineComponent({\n\tsetup() {\n\t\t$1\n\t\treturn {}\n\t},\n})\n</script>",
+		"description": "vue-script-ts (vue3)",
+		"scope": "vue"
+	},
+	"vue-script-ts-setup": {
+		"prefix": "vts",
+		"body": "<script setup lang=\"ts\">\n$1\n</script>",
+		"description": "vue-script-ts-setup-syntax (vue3)",
+		"scope": "vue"
+	},
+	"vue-script-js-setup": {
+		"prefix": "vjs",
+		"body": "<script setup>\n$1\n</script>",
+		"description": "vue-script-js-setup-syntax (vue3)",
+		"scope": "vue"
+	},
+	"vue-script-js-options": {
+		"prefix": "vjs2",
+		"body": "<script>\nexport default {\n\t$1\n}\n</script>",
+		"description": "vue-script-js",
+		"scope": "vue"
+	},
+	"vue-i18n": {
+		"prefix": "vi18n",
+		"body": "<i18n lang=\"yaml\">\n$1\n</i18n>",
+		"description": "vue-i18n-in-file",
+		"scope": "vue"
+	},
+
+	// UnoCSS template snippet
+	"unocss-text": {
+		"prefix": "utext",
+		"body": "class=\"text-[22px] leading-[32px] font-600\"",
+		"description": "unocss-text-template",
+		"scope": "vue,html,jsx,tsx"
+	}
+}
